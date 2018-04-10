@@ -1,5 +1,6 @@
 本系统向网页端和安卓端提供接口，基于json格式，接口调用方法如下图：
 
+
 除了/user/register，/user/checkValid，/user/login之外，其他接口都需要用户登陆，否则会返回错误信息：
 ```
 {

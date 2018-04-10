@@ -1,5 +1,5 @@
 本系统向网页端和安卓端提供接口，基于json格式，接口调用方法如下图：
-
+![接口示例](https://raw.githubusercontent.com/wiki/d4smart/Traveller/image/%E6%8E%A5%E5%8F%A3%E7%A4%BA%E4%BE%8B.png)
 
 除了/user/register，/user/checkValid，/user/login之外，其他接口都需要用户登陆，否则会返回错误信息：
 ```
